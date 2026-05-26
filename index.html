@@ -1,0 +1,81 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Manual Técnico de Redes - Panel de Control</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="description" content="Manual técnico investigativo de configuración de dispositivos de red.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+
+    <style>
+        /* Controla el contenedor principal de la portada */
+        section.cover {
+            padding: 0 2rem;
+            box-sizing: border-box;
+        }
+
+        /* Fuerza la alineación a la izquierda y limita el ancho para que no se desborde */
+        section.cover .cover-main {
+            text-align: left !important;
+            max-width: 800px;
+            margin: 0 auto !important;
+            /* Centra el bloque de contenido en pantallas grandes, pero el texto va a la izquierda */
+            position: relative;
+        }
+
+        /* Estilos para los títulos en la portada */
+        section.cover h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        section.cover h2 {
+            font-size: 1.5rem;
+            color: #007BFF;
+            margin-top: 0;
+            margin-bottom: 2rem;
+        }
+
+        /* Asegura el comportamiento y diseño del botón de la portada */
+        section.cover p a {
+            display: inline-block !important;
+            background-color: #007BFF !important;
+            color: white !important;
+            border: none !important;
+            padding: 0.8rem 2rem !important;
+            border-radius: 4px !important;
+            font-weight: bold !important;
+            text-decoration: none !important;
+            margin-top: 1.5rem !important;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 123, 255, 0.15);
+            cursor: pointer;
+            /* Fuerza a que aparezca la mano de clic */
+        }
+
+        section.cover p a:hover {
+            background-color: #0056b3 !important;
+            color: white !important;
+            transform: translateY(-2px);
+            /* Pequeño efecto visual moderno */
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app">Cargando la infraestructura de red...</div>
+    <script>
+        window.$docsify = {
+            name: 'Manual Técnico LAN',
+            repo: '',
+            loadSidebar: true,
+            coverpage: true,
+            subMaxLevel: 2,
+            themeColor: '#007BFF'
+        }
+    </script>
+    <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+    <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
+    <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-cisco.min.js"></script>
+</body>
+
+</html>
